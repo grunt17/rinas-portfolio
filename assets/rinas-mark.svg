@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Логотип Rinas Digital">
+  <defs>
+    <linearGradient id="tile" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#125581"/><stop offset=".52" stop-color="#092a46"/><stop offset="1" stop-color="#071827"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="17" y1="15" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8faff"/><stop offset=".46" stop-color="#77dfff"/><stop offset="1" stop-color="#1598e5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#tile)" stroke="#65d5ff" stroke-opacity=".72" stroke-width="1.5"/>
+  <path d="M17 49V16h16.5c9 0 14 4.5 14 12 0 5.7-3.1 9.7-8.6 11.3L48 49H36.7l-8.3-9.2h-2.7V49H17Zm8.7-25.3v8.4h7.4c3.5 0 5.4-1.6 5.4-4.2s-1.9-4.2-5.4-4.2h-7.4Z" fill="url(#mark)" fill-rule="evenodd"/>
+  <circle cx="51" cy="13" r="3" fill="#78e4ff"/>
+</svg>
